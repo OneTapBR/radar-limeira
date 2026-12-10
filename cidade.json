@@ -1,0 +1,35 @@
+{
+  "nome": "Limeira",
+  "uf": "SP",
+  "slug": "limeira-sp",
+  "titulo_site": "Radar Limeira",
+  "sistema": "siscam",
+  "url_base": "https://consulta.limeira.sp.leg.br",
+  "posse_inicial": "2025-01-01",
+  "dominio": "",
+  "codigos_tipos": {
+    "139": "Indicações",
+    "140": "Moções",
+    "135": "Projetos de Decreto Legislativo",
+    "137": "Propostas de Emenda à Lei Orgânica",
+    "133": "Projetos de Lei",
+    "134": "Projetos de Lei Complementar",
+    "136": "Projetos de Resolução",
+    "138": "Requerimentos",
+    "2060": "Requerimento de CPI"
+  },
+  "siscam": {
+    "modulo": 8,
+    "id_proposituras": 79
+  },
+  "mesclar_autores": {},
+  "prazo_resposta_dias": 30,
+  "repositorio": "https://github.com/OneTapBR/radar-limeira",
+  "tce_sp": "limeira",
+  "prefeito": {
+    "nome": "",
+    "partido": "",
+    "foto": ""
+  },
+  "subsidios": {}
+}
